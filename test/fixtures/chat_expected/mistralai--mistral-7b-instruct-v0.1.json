@@ -17,15 +17,15 @@
  "tool_call_roundtrip": {
   "error": {
    "type": "TemplateError",
-   "message": "After the optional system message, conversation roles must alternate user/assistant/user/assistant/...",
-   "line": 11
+   "message": "Unexpected role 'tool' after role 'assistant'",
+   "line": 125
   }
  },
  "tool_call_string_arguments": {
   "error": {
-   "type": "TypeError",
-   "message": "can only concatenate str (not \"NoneType\") to str",
-   "line": 20
+   "type": "TemplateError",
+   "message": "Unexpected role 'tool' after role 'assistant'",
+   "line": 125
   }
  },
  "continue_final_message": {
@@ -45,17 +45,13 @@
  },
  "content_parts": {
   "error": {
-   "type": "TypeError",
-   "message": "can only concatenate str (not \"list\") to str",
-   "line": 17
+   "type": "TemplateError",
+   "message": "Only text chunks are supported in user message content.",
+   "line": 147
   }
  },
  "roles_not_alternating": {
-  "error": {
-   "type": "TemplateError",
-   "message": "After the optional system message, conversation roles must alternate user/assistant/user/assistant/...",
-   "line": 11
-  }
+  "output": "<s> [INST] First question.\n\nSecond question. [/INST]"
  },
  "documents": {
   "output": "<s> [INST] What is the capital of France? [/INST]"

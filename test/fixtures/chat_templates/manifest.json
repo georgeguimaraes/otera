@@ -5,11 +5,10 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 1070113,
+    "downloads": 1323097,
     "special_tokens": {},
     "also_in": [
-      "nvidia/Qwen3.8-27B-NVFP4",
-      "sakamakismile/Qwen3.8-27B-MTP-NVFP4"
+      "nvidia/Qwen3.8-27B-NVFP4"
     ]
   },
   {
@@ -18,7 +17,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 497398,
+    "downloads": 433673,
     "special_tokens": {},
     "also_in": []
   },
@@ -28,7 +27,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 336410,
+    "downloads": 353982,
     "special_tokens": {},
     "also_in": []
   },
@@ -38,37 +37,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 40713,
-    "special_tokens": {
-      "bos_token": "<|endoftext|>",
-      "eos_token": "<|endoftext|>",
-      "unk_token": "<|endoftext|>",
-      "pad_token": "<|pad|>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "allenai--olmo-3-7b-instruct",
-    "repo": "allenai/Olmo-3-7B-Instruct",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 384377,
-    "special_tokens": {
-      "bos_token": "<|endoftext|>",
-      "eos_token": "<|endoftext|>",
-      "unk_token": "<|endoftext|>",
-      "pad_token": "<|pad|>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "allenai--olmo-3-7b-think",
-    "repo": "allenai/Olmo-3-7B-Think",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 489660,
+    "downloads": 42967,
     "special_tokens": {
       "bos_token": "<|endoftext|>",
       "eos_token": "<|endoftext|>",
@@ -83,35 +52,8 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 255725,
+    "downloads": 253560,
     "special_tokens": {},
-    "also_in": []
-  },
-  {
-    "name": "cmsmanhattan--jirackdeltanet_27b",
-    "repo": "CMSManhattan/JiRackDeltaNet_27b",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 556517,
-    "special_tokens": {
-      "eos_token": "<|im_end|>",
-      "pad_token": "<|endoftext|>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "cmsmanhattan--jirackultra_1b",
-    "repo": "CMSManhattan/JiRackUltra_1b",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 2490599,
-    "special_tokens": {
-      "bos_token": "<｜begin▁of▁sentence｜>",
-      "eos_token": "<｜end▁of▁sentence｜>",
-      "pad_token": "<｜end▁of▁sentence｜>"
-    },
     "also_in": []
   },
   {
@@ -120,7 +62,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 605592,
+    "downloads": 639255,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "<|im_end|>",
@@ -130,40 +72,12 @@
     "also_in": []
   },
   {
-    "name": "deepseek-ai--deepseek-coder-7b-instruct-v1.5",
-    "repo": "deepseek-ai/deepseek-coder-7b-instruct-v1.5",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "tokenizer_config.json",
-    "downloads": 474340,
-    "special_tokens": {
-      "bos_token": "<｜begin▁of▁sentence｜>",
-      "eos_token": "<|EOT|>",
-      "pad_token": "<｜end▁of▁sentence｜>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "deepseek-ai--deepseek-coder-v2-lite-instruct",
-    "repo": "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "tokenizer_config.json",
-    "downloads": 532094,
-    "special_tokens": {
-      "bos_token": "<｜begin▁of▁sentence｜>",
-      "eos_token": "<｜end▁of▁sentence｜>",
-      "pad_token": "<｜end▁of▁sentence｜>"
-    },
-    "also_in": []
-  },
-  {
     "name": "deepseek-ai--deepseek-r1",
     "repo": "deepseek-ai/DeepSeek-R1",
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 1324679,
+    "downloads": 1413009,
     "special_tokens": {
       "bos_token": "<｜begin▁of▁sentence｜>",
       "eos_token": "<｜end▁of▁sentence｜>",
@@ -177,13 +91,15 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 426121,
+    "downloads": 576922,
     "special_tokens": {
       "bos_token": "<｜begin▁of▁sentence｜>",
       "eos_token": "<｜end▁of▁sentence｜>",
       "pad_token": "<｜end▁of▁sentence｜>"
     },
-    "also_in": []
+    "also_in": [
+      "lmstudio-community/DeepSeek-R1-0528-Qwen3-8B-MLX-4bit"
+    ]
   },
   {
     "name": "deepseek-ai--deepseek-r1-distill-qwen-1.5b",
@@ -191,7 +107,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 1312244,
+    "downloads": 459465,
     "special_tokens": {
       "bos_token": "<｜begin▁of▁sentence｜>",
       "eos_token": "<｜end▁of▁sentence｜>",
@@ -199,9 +115,8 @@
     },
     "also_in": [
       "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
-      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
       "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
-      "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B"
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
     ]
   },
   {
@@ -210,21 +125,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 1377427,
-    "special_tokens": {
-      "bos_token": "<｜begin▁of▁sentence｜>",
-      "eos_token": "<｜end▁of▁sentence｜>",
-      "pad_token": "<｜end▁of▁sentence｜>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "deepseek-ai--deepseek-v3-0324",
-    "repo": "deepseek-ai/DeepSeek-V3-0324",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "tokenizer_config.json",
-    "downloads": 1008047,
+    "downloads": 866047,
     "special_tokens": {
       "bos_token": "<｜begin▁of▁sentence｜>",
       "eos_token": "<｜end▁of▁sentence｜>",
@@ -238,7 +139,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 332547,
+    "downloads": 363001,
     "special_tokens": {
       "bos_token": "<｜begin▁of▁sentence｜>",
       "eos_token": "<｜end▁of▁sentence｜>",
@@ -252,7 +153,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 4691186,
+    "downloads": 4839190,
     "special_tokens": {
       "bos_token": "<|startoftext|>",
       "eos_token": "<|im_end|>",
@@ -262,31 +163,51 @@
     "also_in": []
   },
   {
-    "name": "fastflowlm--gpt-oss-20b-npu2",
-    "repo": "FastFlowLM/GPT-OSS-20B-NPU2",
+    "name": "farbodtavakkoli--otel-2.0-decision-26b-a4b-4bit",
+    "repo": "farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit",
     "mirror_of": null,
     "template_name": "default",
-    "file": "tokenizer_config.json",
-    "downloads": 390025,
+    "file": "chat_template.jinja",
+    "downloads": 2319940,
     "special_tokens": {
-      "bos_token": "<|startoftext|>",
-      "eos_token": "<|return|>",
-      "pad_token": "<|endoftext|>"
+      "bos_token": "<bos>",
+      "eos_token": "<eos>",
+      "unk_token": "<unk>",
+      "pad_token": "<pad>",
+      "mask_token": "<mask>"
     },
     "also_in": []
   },
   {
-    "name": "hmellor--tiny-random-llamaforcausallm",
-    "repo": "hmellor/tiny-random-LlamaForCausalLM",
+    "name": "farbodtavakkoli--otel-2.0-llm-31b-it",
+    "repo": "farbodtavakkoli/OTel-2.0-LLM-31B-IT",
+    "mirror_of": null,
+    "template_name": "default",
+    "file": "chat_template.jinja",
+    "downloads": 509266,
+    "special_tokens": {
+      "bos_token": "<bos>",
+      "eos_token": "<turn|>",
+      "unk_token": "<unk>",
+      "pad_token": "<pad>",
+      "mask_token": "<mask>"
+    },
+    "also_in": []
+  },
+  {
+    "name": "h2oai--h2o-danube3-500m-chat",
+    "repo": "h2oai/h2o-danube3-500m-chat",
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 295158,
+    "downloads": 311053,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "</s>",
       "unk_token": "<unk>",
-      "pad_token": "<unk>"
+      "sep_token": "</s>",
+      "pad_token": "<unk>",
+      "cls_token": "</s>"
     },
     "also_in": []
   },
@@ -296,7 +217,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 96637,
+    "downloads": 49937,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "</s>",
@@ -313,7 +234,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 240196,
+    "downloads": 198920,
     "special_tokens": {
       "bos_token": "<|im_start|>",
       "eos_token": "<|im_end|>",
@@ -321,7 +242,8 @@
       "pad_token": "<|im_end|>"
     },
     "also_in": [
-      "HuggingFaceTB/SmolLM2-135M-Instruct"
+      "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "HuggingFaceTB/SmolLM2-360M-Instruct"
     ]
   },
   {
@@ -330,7 +252,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 748383,
+    "downloads": 134739,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|im_end|>"
@@ -345,7 +267,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 43948,
+    "downloads": 42080,
     "special_tokens": {
       "bos_token": "<|end_of_text|>",
       "eos_token": "<|end_of_text|>",
@@ -360,16 +282,14 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 87715,
+    "downloads": 86095,
     "special_tokens": {
       "bos_token": "<|end_of_text|>",
       "eos_token": "<|end_of_text|>",
       "unk_token": "<|end_of_text|>",
       "pad_token": "<|end_of_text|>"
     },
-    "also_in": [
-      "ibm-granite/granite-3.3-2b-instruct"
-    ]
+    "also_in": []
   },
   {
     "name": "ibm-granite--granite-4.0-micro",
@@ -377,7 +297,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 22104,
+    "downloads": 19360,
     "special_tokens": {
       "bos_token": "<|end_of_text|>",
       "eos_token": "<|end_of_text|>",
@@ -392,28 +312,42 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 635953,
+    "downloads": 281907,
     "special_tokens": {
       "bos_token": "<|end_of_text|>",
       "eos_token": "<|end_of_text|>",
       "unk_token": "<|unk|>",
       "pad_token": "<|pad|>"
     },
-    "also_in": []
+    "also_in": [
+      "ibm-granite/granite-4.1-30b-fp8"
+    ]
   },
   {
-    "name": "k-chirkunov--gemma4-e4b-claims-comparison",
-    "repo": "k-chirkunov/gemma4-e4b-claims-comparison",
+    "name": "ista-daslab--deepseek-v4.1-flash-1017-gsq-rco-gguf",
+    "repo": "ISTA-DASLab/DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 278669,
+    "downloads": 2899363,
+    "special_tokens": {},
+    "also_in": [
+      "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-IQ2_XXS-GGUF",
+      "Abiray/DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-Coder-GGUF"
+    ]
+  },
+  {
+    "name": "katuni4ka--tiny-random-phi3",
+    "repo": "katuni4ka/tiny-random-phi3",
+    "mirror_of": null,
+    "template_name": "default",
+    "file": "tokenizer_config.json",
+    "downloads": 269007,
     "special_tokens": {
-      "bos_token": "<bos>",
-      "eos_token": "<eos>",
+      "bos_token": "<s>",
+      "eos_token": "<|endoftext|>",
       "unk_token": "<unk>",
-      "pad_token": "<pad>",
-      "mask_token": "<mask>"
+      "pad_token": "<|endoftext|>"
     },
     "also_in": []
   },
@@ -423,7 +357,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 804107,
+    "downloads": 1698868,
     "special_tokens": {
       "eos_token": "<|endoftext|>",
       "pad_token": "<|endoftext|>"
@@ -431,21 +365,19 @@
     "also_in": []
   },
   {
-    "name": "lgai-exaone--exaone-3.5-7.8b-instruct-awq",
-    "repo": "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct-AWQ",
+    "name": "lgai-exaone--exaone-3.5-7.8b-instruct",
+    "repo": "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 675102,
+    "downloads": 364405,
     "special_tokens": {
       "bos_token": "[BOS]",
       "eos_token": "[|endofturn|]",
       "unk_token": "[UNK]",
       "pad_token": "[PAD]"
     },
-    "also_in": [
-      "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct"
-    ]
+    "also_in": []
   },
   {
     "name": "microsoft--phi-3-mini-4k-instruct",
@@ -453,7 +385,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 350233,
+    "downloads": 331314,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "<|endoftext|>",
@@ -461,7 +393,7 @@
       "pad_token": "<|endoftext|>"
     },
     "also_in": [
-      "microsoft/Phi-3-mini-128k-instruct"
+      "trl-internal-testing/tiny-Phi3ForCausalLM-3"
     ]
   },
   {
@@ -470,7 +402,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 389290,
+    "downloads": 181797,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "<|endoftext|>",
@@ -485,7 +417,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 372960,
+    "downloads": 178694,
     "special_tokens": {
       "bos_token": "<|endoftext|>",
       "eos_token": "<|im_end|>",
@@ -499,7 +431,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 369483,
+    "downloads": 298992,
     "special_tokens": {
       "bos_token": "<|endoftext|>",
       "eos_token": "<|endoftext|>",
@@ -514,7 +446,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 26526,
+    "downloads": 20476,
     "special_tokens": {
       "bos_token": "<|endoftext|>",
       "eos_token": "<|im_end|>",
@@ -528,21 +460,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 792702,
-    "special_tokens": {
-      "bos_token": "]~!b[",
-      "eos_token": "[e~[",
-      "unk_token": "]!d~["
-    },
-    "also_in": []
-  },
-  {
-    "name": "minimaxai--minimax-m2.7",
-    "repo": "MiniMaxAI/MiniMax-M2.7",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 527802,
+    "downloads": 197356,
     "special_tokens": {
       "bos_token": "]~!b[",
       "eos_token": "[e~[",
@@ -555,16 +473,14 @@
     "repo": "mistralai/Mistral-7B-Instruct-v0.1",
     "mirror_of": null,
     "template_name": "default",
-    "file": "tokenizer_config.json",
-    "downloads": 127095,
+    "file": "chat_template.jinja",
+    "downloads": 152597,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "</s>",
       "unk_token": "<unk>"
     },
     "also_in": [
-      "unsloth/mistral-7b-instruct-v0.2",
-      "unsloth/Mixtral-8x7B-Instruct-v0.1",
       "mistralai/Mistral-7B-Instruct-v0.2"
     ]
   },
@@ -574,7 +490,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 255263,
+    "downloads": 257364,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
@@ -587,7 +503,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 364297,
+    "downloads": 203548,
     "special_tokens": {
       "bos_token": "[BOS]",
       "eos_token": "[EOS]",
@@ -597,27 +513,12 @@
     "also_in": []
   },
   {
-    "name": "nm-testing--smollm-1.7b-instruct-quantized.w4a16",
-    "repo": "nm-testing/SmolLM-1.7B-Instruct-quantized.w4a16",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "tokenizer_config.json",
-    "downloads": 230407,
-    "special_tokens": {
-      "bos_token": "<|im_start|>",
-      "eos_token": "<|im_end|>",
-      "unk_token": "<|endoftext|>",
-      "pad_token": "<|im_end|>"
-    },
-    "also_in": []
-  },
-  {
     "name": "nousresearch--hermes-2-pro-llama-3-8b",
     "repo": "NousResearch/Hermes-2-Pro-Llama-3-8B",
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 3789,
+    "downloads": 3480,
     "special_tokens": {
       "bos_token": "<|begin_of_text|>",
       "eos_token": "<|im_end|>",
@@ -631,7 +532,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 481324,
+    "downloads": 326004,
     "special_tokens": {
       "bos_token": "<|begin_of_text|>",
       "eos_token": "<|im_end|>",
@@ -645,7 +546,7 @@
     "mirror_of": null,
     "template_name": "tool_use",
     "file": "tokenizer_config.json",
-    "downloads": 481324,
+    "downloads": 326004,
     "special_tokens": {
       "bos_token": "<|begin_of_text|>",
       "eos_token": "<|im_end|>",
@@ -661,7 +562,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 1019835,
+    "downloads": 1764569,
     "special_tokens": {
       "bos_token": "<bos>",
       "eos_token": "<eos>",
@@ -670,8 +571,7 @@
       "mask_token": "<mask>"
     },
     "also_in": [
-      "nvidia/Gemma-4-31B-IT-NVFP4",
-      "melcheikh/gemma-4-31B-it-qat-NVFP4-Blackwell"
+      "nvidia/Gemma-4-31B-IT-NVFP4"
     ]
   },
   {
@@ -680,7 +580,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 230710,
+    "downloads": 307574,
     "special_tokens": {
       "bos_token": "[BOS]",
       "eos_token": "[EOS]",
@@ -690,35 +590,49 @@
     "also_in": []
   },
   {
-    "name": "nvidia--kimi-k2.5-nvfp4",
-    "repo": "nvidia/Kimi-K2.5-NVFP4",
+    "name": "nvidia--nemotron-labs-diffusion-3b",
+    "repo": "nvidia/Nemotron-Labs-Diffusion-3B",
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 240734,
-    "special_tokens": {
-      "bos_token": "[BOS]",
-      "eos_token": "[EOS]",
-      "unk_token": "[UNK]",
-      "pad_token": "[EOS]"
-    },
-    "also_in": []
-  },
-  {
-    "name": "nvidia--nvidia-nemotron-3-nano-4b-bf16",
-    "repo": "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 1713512,
+    "downloads": 219947,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "<|im_end|>",
       "unk_token": "<unk>"
     },
     "also_in": [
-      "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4",
+      "nvidia/Nemotron-Labs-Diffusion-8B"
+    ]
+  },
+  {
+    "name": "nvidia--nemotron-mini-4b-instruct",
+    "repo": "nvidia/Nemotron-Mini-4B-Instruct",
+    "mirror_of": null,
+    "template_name": "default",
+    "file": "tokenizer_config.json",
+    "downloads": 246302,
+    "special_tokens": {
+      "bos_token": "<s>",
+      "eos_token": "</s>"
+    },
+    "also_in": []
+  },
+  {
+    "name": "nvidia--nvidia-nemotron-3-nano-30b-a3b-nvfp4",
+    "repo": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4",
+    "mirror_of": null,
+    "template_name": "default",
+    "file": "chat_template.jinja",
+    "downloads": 709526,
+    "special_tokens": {
+      "bos_token": "<s>",
+      "eos_token": "<|im_end|>",
+      "unk_token": "<unk>"
+    },
+    "also_in": [
       "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+      "nvidia/NVIDIA-Nemotron-3-Nano-4B-BF16",
       "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-FP8"
     ]
   },
@@ -728,7 +642,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 974120,
+    "downloads": 612015,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "<|im_end|>",
@@ -745,7 +659,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 1008838,
+    "downloads": 555849,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "<|im_end|>",
@@ -755,12 +669,29 @@
     "also_in": []
   },
   {
+    "name": "nvidia--nvidia-nemotron-3.5-lightning-30b-a3b-nvfp4",
+    "repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+    "mirror_of": null,
+    "template_name": "default",
+    "file": "chat_template.jinja",
+    "downloads": 815951,
+    "special_tokens": {
+      "bos_token": "<s>",
+      "eos_token": "<|im_end|>",
+      "unk_token": "<unk>",
+      "pad_token": "<|im_end|>"
+    },
+    "also_in": [
+      "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
+    ]
+  },
+  {
     "name": "nvidia--nvidia-nemotron-nano-9b-v2",
     "repo": "nvidia/NVIDIA-Nemotron-Nano-9B-v2",
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 244723,
+    "downloads": 278029,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "<SPECIAL_12>",
@@ -774,7 +705,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 1659965,
+    "downloads": 377410,
     "special_tokens": {
       "eos_token": "<|endoftext|>",
       "pad_token": "<|endoftext|>"
@@ -782,38 +713,19 @@
     "also_in": []
   },
   {
-    "name": "nvidia--qwen3.5-122b-a10b-nvfp4",
-    "repo": "nvidia/Qwen3.5-122B-A10B-NVFP4",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 429498,
-    "special_tokens": {
-      "eos_token": "<|im_end|>",
-      "pad_token": "<|endoftext|>"
-    },
-    "also_in": [
-      "ornith-ai/Ornith-1.0-397B-FP8",
-      "empero-ai/Qwen3.8-4B-Distill"
-    ]
-  },
-  {
     "name": "nvidia--qwen3.6-35b-a3b-nvfp4",
     "repo": "nvidia/Qwen3.6-35B-A3B-NVFP4",
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 4377689,
+    "downloads": 3297331,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
     },
     "also_in": [
       "prism-ml/Ternary-Bonsai-27B-mlx-2bit",
-      "prism-ml/Bonsai-27B-mlx-1bit",
-      "nvidia/Qwen3.6-27B-NVFP4",
-      "Bahushruth/Qwen3.6-35B-A3B-abliterated-v4",
-      "Alennnndy/Qwen3.6-27B-AWQ-4bit"
+      "prism-ml/Bonsai-27B-mlx-1bit"
     ]
   },
   {
@@ -822,7 +734,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 550946,
+    "downloads": 682276,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
@@ -835,15 +747,14 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 5933604,
+    "downloads": 5058523,
     "special_tokens": {
       "bos_token": "<|startoftext|>",
       "eos_token": "<|return|>",
       "pad_token": "<|endoftext|>"
     },
     "also_in": [
-      "openai/gpt-oss-120b",
-      "trl-internal-testing/tiny-GptOssForCausalLM"
+      "openai/gpt-oss-120b"
     ]
   },
   {
@@ -852,7 +763,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 355475,
+    "downloads": 237048,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "</s>",
@@ -867,22 +778,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 1328986,
-    "special_tokens": {
-      "bos_token": "<s>",
-      "eos_token": "</s>",
-      "unk_token": "<unk>",
-      "pad_token": "</s>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "openbmb--minicpm5-2b-mlx",
-    "repo": "openbmb/MiniCPM5-2B-MLX",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 583739,
+    "downloads": 1022985,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "</s>",
@@ -897,7 +793,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 1365252,
+    "downloads": 1224152,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
@@ -906,8 +802,25 @@
       "ornith-ai/Ornith-1.5-35B-A3B-NVFP4",
       "ornith-ai/Ornith-1.5-35B-A3B-FP8",
       "ornith-ai/Ornith-1.5-35B-A3B-MLX",
-      "ornith-ai/Ornith-1.5-35B-A3B"
+      "ornith-ai/Ornith-1.5-35B-A3B",
+      "ornith-ai/Ornith-1.5-35B-A3B-MLX-4bit",
+      "ornith-ai/Ornith-1.5-35B-A3B-MLX-8bit",
+      "ornith-ai/Ornith-1.5-35B-A3B-MLX-6bit",
+      "ornith-ai/Ornith-1.0-35B-FP8"
     ]
+  },
+  {
+    "name": "ornith-ai--ornith-1.0-397b-fp8",
+    "repo": "ornith-ai/Ornith-1.0-397B-FP8",
+    "mirror_of": null,
+    "template_name": "default",
+    "file": "chat_template.jinja",
+    "downloads": 231302,
+    "special_tokens": {
+      "eos_token": "<|im_end|>",
+      "pad_token": "<|endoftext|>"
+    },
+    "also_in": []
   },
   {
     "name": "ornith-ai--ornith-1.0-9b",
@@ -915,14 +828,17 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 781883,
+    "downloads": 761251,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
     },
     "also_in": [
       "ornith-ai/Ornith-1.5-397B-NVFP4",
-      "ornith-ai/Ornith-1.5-397B-FP8"
+      "ornith-ai/Ornith-1.5-122B-FP8",
+      "ornith-ai/Ornith-1.5-397B-FP8",
+      "cyankiwi/Ornith-1.0-9B-AWQ-INT4",
+      "ornith-ai/Ornith-1.5-397B"
     ]
   },
   {
@@ -931,17 +847,19 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 747618,
+    "downloads": 933783,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
     },
     "also_in": [
       "ornith-ai/Ornith-1.5-9B",
-      "OBLITERATUS/Ornith-1.5-9B-OBLITERATED",
-      "ornith-ai/Ornith-1.5-9B-MLX-8bit",
       "ornith-ai/Ornith-1.5-9B-MLX",
-      "ornith-ai/Ornith-1.5-9B-MLX-4bit"
+      "ornith-ai/Ornith-1.5-9B-MLX-8bit",
+      "ornith-ai/Ornith-1.5-9B-MLX-4bit",
+      "ornith-ai/Ornith-1.5-122B",
+      "ornith-ai/Ornith-1.5-9B-MLX-6bit",
+      "OBLITERATUS/Ornith-1.5-9B-OBLITERATED"
     ]
   },
   {
@@ -950,130 +868,30 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 628296,
+    "downloads": 956869,
     "special_tokens": {},
     "also_in": []
   },
   {
-    "name": "poolside--laguna-m.1",
-    "repo": "poolside/Laguna-M.1",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 509076,
-    "special_tokens": {
-      "bos_token": "〈|EOS|〉",
-      "eos_token": "〈|EOS|〉",
-      "unk_token": "〈|UNK|〉",
-      "sep_token": "〈|SEP|〉",
-      "pad_token": "〈|PAD|〉",
-      "cls_token": "〈|CLS|〉",
-      "mask_token": "〈|MASK|〉"
-    },
-    "also_in": []
-  },
-  {
-    "name": "poolside--laguna-s-2.1",
-    "repo": "poolside/Laguna-S-2.1",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 364049,
-    "special_tokens": {
-      "bos_token": "〈|EOS|〉",
-      "eos_token": "〈|EOS|〉",
-      "unk_token": "〈|UNK|〉",
-      "sep_token": "〈|SEP|〉",
-      "pad_token": "〈|PAD|〉",
-      "cls_token": "〈|CLS|〉",
-      "mask_token": "〈|MASK|〉"
-    },
-    "also_in": []
-  },
-  {
-    "name": "poolside--laguna-xs-2.1",
-    "repo": "poolside/Laguna-XS-2.1",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 440897,
-    "special_tokens": {
-      "bos_token": "〈|EOS|〉",
-      "eos_token": "〈|EOS|〉",
-      "unk_token": "〈|UNK|〉",
-      "sep_token": "〈|SEP|〉",
-      "pad_token": "〈|PAD|〉",
-      "cls_token": "〈|CLS|〉",
-      "mask_token": "〈|MASK|〉"
-    },
-    "also_in": []
-  },
-  {
-    "name": "poolside--laguna-xs.2",
-    "repo": "poolside/Laguna-XS.2",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 520968,
-    "special_tokens": {
-      "bos_token": "〈|EOS|〉",
-      "eos_token": "〈|EOS|〉",
-      "unk_token": "〈|UNK|〉",
-      "sep_token": "〈|SEP|〉",
-      "pad_token": "〈|PAD|〉",
-      "cls_token": "〈|CLS|〉",
-      "mask_token": "〈|MASK|〉"
-    },
-    "also_in": []
-  },
-  {
-    "name": "primeintellect--qwen3-0.6b",
-    "repo": "PrimeIntellect/Qwen3-0.6B",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 741392,
-    "special_tokens": {
-      "eos_token": "<|im_end|>",
-      "pad_token": "<|endoftext|>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "quanttrio--qwen3-vl-30b-a3b-instruct-awq",
-    "repo": "QuantTrio/Qwen3-VL-30B-A3B-Instruct-AWQ",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.json",
-    "downloads": 514635,
-    "special_tokens": {
-      "eos_token": "<|im_end|>",
-      "pad_token": "<|endoftext|>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "qwen--qwen2-0.5b",
-    "repo": "Qwen/Qwen2-0.5B",
+    "name": "qwen--qwen2-7b",
+    "repo": "Qwen/Qwen2-7B",
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 246924,
+    "downloads": 222721,
     "special_tokens": {
       "eos_token": "<|endoftext|>",
       "pad_token": "<|endoftext|>"
     },
-    "also_in": [
-      "Qwen/Qwen2-7B"
-    ]
+    "also_in": []
   },
   {
-    "name": "qwen--qwen2-1.5b-instruct",
-    "repo": "Qwen/Qwen2-1.5B-Instruct",
+    "name": "qwen--qwen2-7b-instruct",
+    "repo": "Qwen/Qwen2-7B-Instruct",
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 310858,
+    "downloads": 253119,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
@@ -1088,14 +906,15 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 1304867,
+    "downloads": 1290443,
     "special_tokens": {
       "eos_token": "<|endoftext|>",
       "pad_token": "<|endoftext|>"
     },
     "also_in": [
       "Qwen/Qwen2.5-7B",
-      "Qwen/Qwen2.5-1.5B"
+      "Qwen/Qwen2.5-1.5B",
+      "Qwen/Qwen2.5-3B"
     ]
   },
   {
@@ -1104,38 +923,34 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 6895413,
+    "downloads": 6094765,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
     },
     "also_in": [
       "Qwen/Qwen2.5-Coder-7B-Instruct",
-      "Qwen/Qwen2.5-0.5B-Instruct",
       "Qwen/Qwen2.5-1.5B-Instruct",
-      "Qwen/Qwen2.5-3B-Instruct",
+      "Qwen/Qwen2.5-0.5B-Instruct",
       "trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
-      "Qwen/Qwen2.5-7B-Instruct-AWQ",
+      "Qwen/Qwen2.5-3B-Instruct",
       "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "Qwen/Qwen2.5-7B-Instruct-AWQ",
+      "Qwen/Qwen2.5-32B-Instruct-AWQ",
       "Qwen/Qwen2.5-14B-Instruct-AWQ",
       "Qwen/Qwen2.5-32B-Instruct",
-      "Qwen/Qwen2.5-Coder-32B-Instruct-AWQ",
-      "Qwen/Qwen2.5-32B-Instruct-AWQ",
-      "Qwen/Qwen2.5-14B-Instruct",
-      "Qwen/Qwen2.5-3B-Instruct-AWQ",
       "Qwen/Qwen2.5-Coder-7B-Instruct-AWQ",
+      "Qwen/Qwen2.5-3B-Instruct-AWQ",
+      "Qwen/Qwen2.5-Coder-32B-Instruct-AWQ",
       "Qwen/Qwen2.5-Coder-32B-Instruct",
-      "Orion-zhen/Qwen2.5-Coder-7B-Instruct-AWQ",
-      "Qwen/Qwen2.5-32B-Instruct-GPTQ-Int4",
-      "Qwen/Qwen2.5-72B-Instruct-AWQ",
-      "Qwen/Qwen2.5-Coder-3B-Instruct",
-      "Qwen/Qwen2.5-Coder-7B-Instruct-GPTQ-Int4",
-      "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "Qwen/Qwen2.5-14B-Instruct",
       "Qwen/Qwen2.5-Coder-1.5B",
-      "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ",
-      "Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4",
+      "RedHatAI/Qwen2.5-7B-Instruct-FP8-dynamic",
+      "Qwen/Qwen2.5-Coder-3B-Instruct",
       "Qwen/Qwen2.5-Coder-7B",
-      "Qwen/Qwen2.5-72B-Instruct"
+      "Qwen/Qwen2.5-32B-Instruct-GPTQ-Int8",
+      "Qwen/Qwen2.5-Coder-14B-Instruct-AWQ",
+      "Qwen/Qwen2.5-Coder-1.5B-Instruct"
     ]
   },
   {
@@ -1144,13 +959,28 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 56617,
+    "downloads": 34821,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
     },
+    "also_in": []
+  },
+  {
+    "name": "qwen--qwen3-1.7b-base",
+    "repo": "Qwen/Qwen3-1.7B-Base",
+    "mirror_of": null,
+    "template_name": "default",
+    "file": "tokenizer_config.json",
+    "downloads": 692839,
+    "special_tokens": {
+      "eos_token": "<|endoftext|>",
+      "pad_token": "<|endoftext|>"
+    },
     "also_in": [
-      "Qwen/Qwen2.5-Math-1.5B"
+      "Qwen/Qwen3-8B-Base",
+      "Qwen/Qwen3-4B-Base",
+      "Qwen/Qwen3-0.6B-Base"
     ]
   },
   {
@@ -1159,16 +989,15 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 2773818,
+    "downloads": 14685959,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
     },
     "also_in": [
       "Qwen/Qwen3-4B-Instruct-2507-FP8",
-      "Qwen/Qwen3-30B-A3B-Instruct-2507",
       "Qwen/Qwen3-30B-A3B-Instruct-2507-FP8",
-      "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8"
+      "Qwen/Qwen3-30B-A3B-Instruct-2507"
     ]
   },
   {
@@ -1177,7 +1006,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 610295,
+    "downloads": 195976,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
@@ -1190,42 +1019,24 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 8809116,
+    "downloads": 5407244,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
     },
     "also_in": [
-      "Qwen/Qwen3-0.6B",
-      "Qwen/Qwen3-4B",
       "Qwen/Qwen3-14B",
-      "Qwen/Qwen3-1.7B",
+      "Qwen/Qwen3-0.6B",
       "Qwen/Qwen3-32B",
+      "Qwen/Qwen3-4B",
+      "Qwen/Qwen3-1.7B",
       "Qwen/Qwen3-14B-AWQ",
-      "Qwen/Qwen3-8B-AWQ",
+      "Qwen/Qwen3-14B-FP8",
       "Qwen/Qwen3-30B-A3B",
+      "trl-internal-testing/tiny-Qwen3MoeForCausalLM",
       "Qwen/Qwen3-32B-AWQ",
       "Qwen/Qwen3-8B-FP8",
-      "Qwen/Qwen3-235B-A22B",
-      "RedHatAI/Qwen3-32B-NVFP4"
-    ]
-  },
-  {
-    "name": "qwen--qwen3-8b-base",
-    "repo": "Qwen/Qwen3-8B-Base",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "tokenizer_config.json",
-    "downloads": 746822,
-    "special_tokens": {
-      "eos_token": "<|endoftext|>",
-      "pad_token": "<|endoftext|>"
-    },
-    "also_in": [
-      "Qwen/Qwen3-0.6B-Base",
-      "Qwen/Qwen3-4B-Base",
-      "Qwen/Qwen3-1.7B-Base",
-      "DavidAU/Qwen3-8B-64k-Context-2X-Josiefied-Uncensored"
+      "Qwen/Qwen3-235B-A22B"
     ]
   },
   {
@@ -1234,15 +1045,13 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 552103,
+    "downloads": 1931432,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
     },
     "also_in": [
-      "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8",
-      "cyankiwi/Qwen3-Coder-30B-A3B-Instruct-AWQ-4bit",
-      "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8"
+      "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8"
     ]
   },
   {
@@ -1251,27 +1060,15 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 1034239,
+    "downloads": 523884,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
     },
     "also_in": [
+      "NexVeridian/Qwen3-Coder-Next-8bit",
       "Qwen/Qwen3-Coder-Next"
     ]
-  },
-  {
-    "name": "qwen--qwen3guard-gen-0.6b",
-    "repo": "Qwen/Qwen3Guard-Gen-0.6B",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "tokenizer_config.json",
-    "downloads": 227108,
-    "special_tokens": {
-      "eos_token": "<|im_end|>",
-      "pad_token": "<|endoftext|>"
-    },
-    "also_in": []
   },
   {
     "name": "qwen--qwq-32b",
@@ -1279,7 +1076,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 37420,
+    "downloads": 27963,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
@@ -1292,7 +1089,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 331569,
+    "downloads": 488755,
     "special_tokens": {
       "bos_token": "<|startoftext|>",
       "eos_token": "<|role_end|>",
@@ -1302,76 +1099,16 @@
     "also_in": []
   },
   {
-    "name": "redhatai--nvidia-nemotron-3.5-lightning-30b-a3b-fp8",
-    "repo": "RedHatAI/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-FP8",
+    "name": "salesforce--llama-xlam-2-8b-fc-r",
+    "repo": "Salesforce/Llama-xLAM-2-8b-fc-r",
     "mirror_of": null,
     "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 958809,
+    "file": "tokenizer_config.json",
+    "downloads": 209583,
     "special_tokens": {
-      "bos_token": "<s>",
-      "eos_token": "<|im_end|>",
-      "unk_token": "<unk>",
-      "pad_token": "<|im_end|>"
-    },
-    "also_in": [
-      "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
-      "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
-    ]
-  },
-  {
-    "name": "stelterlab--qwen3-30b-a3b-instruct-2507-awq",
-    "repo": "stelterlab/Qwen3-30B-A3B-Instruct-2507-AWQ",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 386856,
-    "special_tokens": {
-      "eos_token": "<|im_end|>",
-      "pad_token": "<|endoftext|>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "stepfun-ai--step-3.5-flash",
-    "repo": "stepfun-ai/Step-3.5-Flash",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 264011,
-    "special_tokens": {
-      "bos_token": "<｜begin▁of▁sentence｜>",
-      "eos_token": "<|im_end|>",
-      "pad_token": "<｜end▁of▁sentence｜>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "swiss-ai--apertus-8b-instruct-2509",
-    "repo": "swiss-ai/Apertus-8B-Instruct-2509",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 432443,
-    "special_tokens": {
-      "bos_token": "<s>",
-      "eos_token": "<|assistant_end|>",
-      "unk_token": "<unk>",
-      "pad_token": "<pad>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "tencent--hy3",
-    "repo": "tencent/Hy3",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 734232,
-    "special_tokens": {
-      "bos_token": "<｜hy_begin_of_sentence:opensource｜>",
-      "eos_token": "<｜hy_eos:opensource｜>",
-      "pad_token": "<｜hy_pad:opensource｜>"
+      "bos_token": "<|begin_of_text|>",
+      "eos_token": "<|eot_id|>",
+      "pad_token": "<|eot_id|>"
     },
     "also_in": []
   },
@@ -1381,7 +1118,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 11975,
+    "downloads": 14486,
     "special_tokens": {
       "eos_token": "<|endoftext|>",
       "pad_token": "<|pad|>"
@@ -1394,7 +1131,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 812349,
+    "downloads": 2726087,
     "special_tokens": {
       "eos_token": "<|im_end|>",
       "pad_token": "<|endoftext|>"
@@ -1407,7 +1144,7 @@
     "mirror_of": "CohereLabs/c4ai-command-r-08-2024",
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 309,
+    "downloads": 569,
     "special_tokens": {
       "bos_token": "<BOS_TOKEN>",
       "eos_token": "<|END_OF_TURN_TOKEN|>",
@@ -1421,7 +1158,7 @@
     "mirror_of": "CohereLabs/c4ai-command-r-08-2024",
     "template_name": "rag",
     "file": "tokenizer_config.json",
-    "downloads": 309,
+    "downloads": 569,
     "special_tokens": {
       "bos_token": "<BOS_TOKEN>",
       "eos_token": "<|END_OF_TURN_TOKEN|>",
@@ -1435,7 +1172,7 @@
     "mirror_of": "CohereLabs/c4ai-command-r-08-2024",
     "template_name": "tool_use",
     "file": "tokenizer_config.json",
-    "downloads": 309,
+    "downloads": 569,
     "special_tokens": {
       "bos_token": "<BOS_TOKEN>",
       "eos_token": "<|END_OF_TURN_TOKEN|>",
@@ -1449,7 +1186,7 @@
     "mirror_of": "google/gemma-2-2b-it",
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 18102,
+    "downloads": 15017,
     "special_tokens": {
       "bos_token": "<bos>",
       "eos_token": "<eos>",
@@ -1457,7 +1194,8 @@
       "pad_token": "<pad>"
     },
     "also_in": [
-      "hugging-quants/gemma-2-9b-it-AWQ-INT4"
+      "hugging-quants/gemma-2-9b-it-AWQ-INT4",
+      "trl-internal-testing/tiny-Gemma2ForCausalLM"
     ]
   },
   {
@@ -1466,7 +1204,7 @@
     "mirror_of": "google/gemma-3-1b-it",
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 49351,
+    "downloads": 61104,
     "special_tokens": {
       "bos_token": "<bos>",
       "eos_token": "<end_of_turn>",
@@ -1474,7 +1212,8 @@
       "pad_token": "<pad>"
     },
     "also_in": [
-      "unsloth/gemma-3-4b-it"
+      "unsloth/gemma-3-4b-it",
+      "cjvt/GaMS3-12B-Instruct"
     ]
   },
   {
@@ -1483,7 +1222,7 @@
     "mirror_of": "google/gemma-3n-E4B-it",
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 108740,
+    "downloads": 251511,
     "special_tokens": {
       "bos_token": "<bos>",
       "eos_token": "<end_of_turn>",
@@ -1498,7 +1237,7 @@
     "mirror_of": "meta-llama/Meta-Llama-3-8B-Instruct",
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 41256,
+    "downloads": 32744,
     "special_tokens": {
       "bos_token": "<|begin_of_text|>",
       "eos_token": "<|eot_id|>",
@@ -1515,7 +1254,7 @@
     "mirror_of": "meta-llama/Llama-3.1-8B-Instruct",
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 174127,
+    "downloads": 286394,
     "special_tokens": {
       "bos_token": "<|begin_of_text|>",
       "eos_token": "<|eot_id|>",
@@ -1532,7 +1271,7 @@
     "mirror_of": "meta-llama/Llama-3.2-11B-Vision-Instruct",
     "template_name": "default",
     "file": "chat_template.json",
-    "downloads": 16386,
+    "downloads": 14310,
     "special_tokens": {
       "bos_token": "<|begin_of_text|>",
       "eos_token": "<|eot_id|>",
@@ -1546,14 +1285,13 @@
     "mirror_of": "meta-llama/Llama-3.2-1B-Instruct",
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 818737,
+    "downloads": 338403,
     "special_tokens": {
       "bos_token": "<|begin_of_text|>",
       "eos_token": "<|eot_id|>",
       "pad_token": "<|finetune_right_pad_id|>"
     },
     "also_in": [
-      "RedHatAI/Llama-3.2-3B-Instruct-FP8-dynamic",
       "unsloth/Llama-3.2-3B-Instruct"
     ]
   },
@@ -1563,7 +1301,7 @@
     "mirror_of": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 3036,
+    "downloads": 5462,
     "special_tokens": {
       "bos_token": "<|begin_of_text|>",
       "eos_token": "<|eot|>",
@@ -1572,12 +1310,29 @@
     "also_in": []
   },
   {
+    "name": "unsloth--mistral-7b-instruct-v0.2",
+    "repo": "unsloth/mistral-7b-instruct-v0.2",
+    "mirror_of": "mistralai/Mistral-7B-Instruct-v0.2",
+    "template_name": "default",
+    "file": "tokenizer_config.json",
+    "downloads": 982,
+    "special_tokens": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "<unk>",
+      "pad_token": "<unk>"
+    },
+    "also_in": [
+      "unsloth/Mixtral-8x7B-Instruct-v0.1"
+    ]
+  },
+  {
     "name": "unsloth--mistral-7b-instruct-v0.3",
     "repo": "unsloth/mistral-7b-instruct-v0.3",
     "mirror_of": "mistralai/Mistral-7B-Instruct-v0.3",
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 4680,
+    "downloads": 7599,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "</s>",
@@ -1592,7 +1347,7 @@
     "mirror_of": "mistralai/Mistral-Nemo-Instruct-2407",
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 1321,
+    "downloads": 1890,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "</s>",
@@ -1607,7 +1362,7 @@
     "mirror_of": "mistralai/Mistral-Small-24B-Instruct-2501",
     "template_name": "default",
     "file": "tokenizer_config.json",
-    "downloads": 8121,
+    "downloads": 11082,
     "special_tokens": {
       "bos_token": "<s>",
       "eos_token": "</s>",
@@ -1617,27 +1372,12 @@
     "also_in": []
   },
   {
-    "name": "utter-project--eurollm-1.7b-instruct",
-    "repo": "utter-project/EuroLLM-1.7B-Instruct",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "tokenizer_config.json",
-    "downloads": 231368,
-    "special_tokens": {
-      "bos_token": "<s>",
-      "eos_token": "<|im_end|>",
-      "unk_token": "<unk>",
-      "pad_token": "</s>"
-    },
-    "also_in": []
-  },
-  {
     "name": "zai-org--glm-4.5-air",
     "repo": "zai-org/GLM-4.5-Air",
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 764275,
+    "downloads": 396196,
     "special_tokens": {
       "eos_token": "<|endoftext|>",
       "pad_token": "<|endoftext|>"
@@ -1650,35 +1390,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 1085125,
-    "special_tokens": {
-      "eos_token": "<|endoftext|>",
-      "pad_token": "<|endoftext|>"
-    },
-    "also_in": [
-      "QuantTrio/GLM-4.7-Flash-AWQ"
-    ]
-  },
-  {
-    "name": "zai-org--glm-5",
-    "repo": "zai-org/GLM-5",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 907939,
-    "special_tokens": {
-      "eos_token": "<|endoftext|>",
-      "pad_token": "<|endoftext|>"
-    },
-    "also_in": []
-  },
-  {
-    "name": "zai-org--glm-5.1",
-    "repo": "zai-org/GLM-5.1",
-    "mirror_of": null,
-    "template_name": "default",
-    "file": "chat_template.jinja",
-    "downloads": 554492,
+    "downloads": 992428,
     "special_tokens": {
       "eos_token": "<|endoftext|>",
       "pad_token": "<|endoftext|>"
@@ -1691,14 +1403,12 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 390974,
+    "downloads": 984829,
     "special_tokens": {
       "eos_token": "<|endoftext|>",
       "pad_token": "<|endoftext|>"
     },
-    "also_in": [
-      "nvidia/GLM-5.2-NVFP4"
-    ]
+    "also_in": []
   },
   {
     "name": "zai-org--glm-5.3",
@@ -1706,7 +1416,7 @@
     "mirror_of": null,
     "template_name": "default",
     "file": "chat_template.jinja",
-    "downloads": 1873260,
+    "downloads": 627206,
     "special_tokens": {
       "eos_token": "<|endoftext|>",
       "pad_token": "<|endoftext|>"
