@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.2.1](https://github.com/georgeguimaraes/otera/compare/v0.2.0...v0.2.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* compare the errno of a math range error, not libc's wording ([5e7150c](https://github.com/georgeguimaraes/otera/commit/5e7150cc2920d43b1f65fc724efad331b8cfa616))
+
+
+### Miscellaneous
+
+* **ci:** Publish to Hex with a workload identity instead of an API key ([0f7aaa6](https://github.com/georgeguimaraes/otera/commit/0f7aaa62ac3ed2b928e8733756786080a2ffdc24))
+* **deps:** Bump all dependencies ([ca476ae](https://github.com/georgeguimaraes/otera/commit/ca476aede1049c193c6b22964955579ee590c42c))
+* **deps:** Bump amannn/action-semantic-pull-request ([#19](https://github.com/georgeguimaraes/otera/issues/19)) ([ec7fc38](https://github.com/georgeguimaraes/otera/commit/ec7fc3839d7bb347ee11040b43813bd51e094a60))
+* **deps:** Bump astral-sh/setup-uv from 10.3.0 to 10.3.2 ([#3](https://github.com/georgeguimaraes/otera/issues/3)) ([16c0af7](https://github.com/georgeguimaraes/otera/commit/16c0af736e81bd8e60074197523a2345fd24f9f9))
+* **deps:** Bump georgeguimaraes/workflows/.github/workflows/on-release-published.yml ([#21](https://github.com/georgeguimaraes/otera/issues/21)) ([830754a](https://github.com/georgeguimaraes/otera/commit/830754aa54f09c499795c28cc2e383277373e817))
+* **deps:** Bump peter-evans/create-pull-request from 8.1.1 to 8.1.3 ([#13](https://github.com/georgeguimaraes/otera/issues/13)) ([e735f1a](https://github.com/georgeguimaraes/otera/commit/e735f1a818ee500a9fe79d7522cd21a62a95835c))
+
 ## [0.2.0](https://github.com/georgeguimaraes/otera/compare/v0.1.0...v0.2.0) (2026-10-20)
 
 
