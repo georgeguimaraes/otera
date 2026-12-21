@@ -73,12 +73,13 @@
     {%- if message.role == "user" -%}
         {{ "<|im_start|>" + message.role + "\n"  + content + "<|im_end|>\n" }}
     {%- elif message.role == "assistant" -%}
-        {% generation %}
         {%- if reasoning_mode == "/think" -%}
-            {{ "<|im_start|>assistant\n" + content.lstrip("\n") + "<|im_end|>\n" }}
+            {{ "<|im_start|>assistant\n" }}
         {%- else -%}
-            {{ "<|im_start|>assistant\n" + "<think>\n\n</think>\n" + content.lstrip("\n") + "<|im_end|>\n" }}
+            {{ "<|im_start|>assistant\n" + "<think>\n\n</think>\n" }}
         {%- endif -%}
+        {% generation %}
+        {{- content.lstrip("\n") + "<|im_end|>\n" -}}
         {% endgeneration %}
     {%- elif message.role == "tool" -%}
     {{ "<|im_start|>" + "user\n"  + content + "<|im_end|>\n" }}
