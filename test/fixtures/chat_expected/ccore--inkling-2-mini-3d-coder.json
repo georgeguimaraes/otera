@@ -1,0 +1,54 @@
+{
+ "user": {
+  "output": "<|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>Hello! What can you do?<|end_message|>"
+ },
+ "user_without_generation_prompt": {
+  "output": "<|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>Hello! What can you do?<|end_message|>"
+ },
+ "system_multiturn": {
+  "output": "<|message_system|><|content_text|>You are a helpful assistant.<|end_message|><|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>What is 2+2?<|end_message|><|message_model|><|content_text|>2+2 equals 4.<|end_message|><|content_model_end_sampling|><|message_user|><|content_text|>And 3+3?<|end_message|>"
+ },
+ "multiturn_ending_with_assistant": {
+  "output": "<|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>Name a color.<|end_message|><|message_model|><|content_text|>Blue.<|end_message|><|content_model_end_sampling|><|message_user|><|content_text|>Another one, please.<|end_message|><|message_model|><|content_text|>Green.<|end_message|><|content_model_end_sampling|>"
+ },
+ "tools_defined": {
+  "output": "<|message_system|>tool_declare<|content_xml|>[{\"description\":\"Get the current weather in a city. Use <celsius> & 'metric' units > 0.\",\"name\":\"get_weather\",\"parameters\":{\"properties\":{\"days\":{\"default\":1,\"description\":\"Number of days\",\"type\":\"integer\"},\"location\":{\"description\":\"The city, for example \\\"Paris, France\\\"\",\"type\":\"string\"},\"unit\":{\"enum\":[\"celsius\",\"fahrenheit\"],\"type\":\"string\"}},\"required\":[\"location\"],\"type\":\"object\"},\"type\":\"function\"},{\"description\":\"Search the web.\",\"name\":\"search\",\"parameters\":{\"properties\":{\"max_results\":{\"minimum\":0.5,\"type\":\"number\"},\"query\":{\"type\":\"string\"}},\"required\":[\"query\",\"max_results\"],\"type\":\"object\"},\"type\":\"function\"}]<|end_message|><|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>What is the weather in Paris?<|end_message|>"
+ },
+ "tool_call_roundtrip": {
+  "output": "<|message_system|>tool_declare<|content_xml|>[{\"description\":\"Get the current weather in a city.\",\"name\":\"get_weather\",\"parameters\":{\"properties\":{\"location\":{\"description\":\"The city name\",\"type\":\"string\"},\"unit\":{\"enum\":[\"celsius\",\"fahrenheit\"],\"type\":\"string\"}},\"required\":[\"location\"],\"type\":\"object\"},\"type\":\"function\"}]<|end_message|><|message_system|><|content_text|>You can call tools.<|end_message|><|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>What is the weather in São Paulo?<|end_message|><|message_model|>get_weather<|content_invoke_tool_json|>{\"name\":\"get_weather\",\"args\":{\"days\":2,\"location\":\"São Paulo\",\"unit\":\"celsius\"}}<|end_message|><|content_model_end_sampling|><|message_tool|>get_weather<|content_text|>{\"temperature\": 22.5, \"condition\": \"sunny\"}<|end_message|>"
+ },
+ "tool_call_string_arguments": {
+  "error": {
+   "type": "TemplateError",
+   "message": "tool call arguments must be a parsed object, not a JSON string; canonicalize upstream",
+   "line": 108
+  }
+ },
+ "continue_final_message": {
+  "output": "<|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>Finish the sentence.<|end_message|><|message_model|><|content_text|>The capital of France is"
+ },
+ "unicode": {
+  "output": "<|message_system|><|content_text|>Você é um assistente útil. 🙂<|end_message|><|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>日本語で答えて。Emoji: 👍🏽 👨‍👩‍👧 «quotes» \"double\" 'single' <b>&amp;</b>\ttab, back\\slash,\nnew line.  <|end_message|>"
+ },
+ "thinking_disabled": {
+  "output": "<|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>Give me a short answer: what is the speed of light?<|end_message|>"
+ },
+ "reasoning_history": {
+  "output": "<|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>Hi there.<|end_message|><|message_model|><|content_text|><think>\nThe user greets me.\n</think>\n\nHello! How can I help?<|end_message|><|content_model_end_sampling|><|message_user|><|content_text|>What is 7 * 6?<|end_message|><|message_model|><|content_thinking|>Seven times six is forty-two.<|end_message|><|message_model|><|content_text|>It is 42.<|end_message|><|content_model_end_sampling|><|message_user|><|content_text|>And 6 * 9?<|end_message|>"
+ },
+ "date_string": {
+  "output": "<|message_system|><|content_text|>Answer briefly.<|end_message|><|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>What day is it?<|end_message|>"
+ },
+ "content_parts": {
+  "output": "<|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>What is in this image?<|end_message|><|message_user|><|content_image|><|unused_200054|><|end_message|>"
+ },
+ "roles_not_alternating": {
+  "output": "<|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>First question.<|end_message|><|message_user|><|content_text|>Second question.<|end_message|>"
+ },
+ "documents": {
+  "output": "<|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>What is the capital of France?<|end_message|>"
+ },
+ "reasoning_effort": {
+  "output": "<|message_system|><|content_text|>You are terse.<|end_message|><|message_system|><|content_text|>Thinking effort level: 0.2<|end_message|><|message_user|><|content_text|>Explain recursion in one line.<|end_message|>"
+ }
+}
